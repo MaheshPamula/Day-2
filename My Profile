@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Profile</title>
+</head>
+<body>
+
+  <h1>Mahesh</h1>
+  <h3>Passionate Web Developer & Learner</h3>
+  <p>
+    <a href="#">Home</a> | 
+    <a href="#">About</a> | 
+    <a href="#">Contact</a>
+  </p>
+  <img src="D:\personal documents\New folder\photo and sign/myphoto.jpeg" alt="Mahesh's Photo" 
+       style="display:block; margin-bottom:15px; width:150px; height:150px; border-radius:10px;" />
+
+  <h2>About Me</h2>
+  <p>Hello! I am Mahesh. I love exploring web technologies and building useful projects. Learning keeps me motivated and inspired.</p>
+
+  <h2>My Favorite Skills</h2>
+  <ul>
+    <li>HTML & CSS</li>
+    <li>JavaScript</li>
+    <li>Problem Solving</li>
+    <li>Team Collaboration</li>
+  </ul>
+
+  <h2>My Hobbies</h2>
+  <table border="1" cellpadding="5" cellspacing="0" style="border-collapse:collapse;">
+    <tr>
+      <th>Hobby</th>
+      <th>Years Practiced</th>
+    </tr>
+    <tr>
+      <td>Playing Cricket</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>Reading Books</td>
+      <td>6</td>
+    </tr>
+  </table>
+
+  <h2>Contact Me</h2>
+  <form>
+    <label for="name">Name:</label><br />
+    <input type="text" id="name" name="name" required /><br /><br />
+
+    <label for="email">Email:</label><br />
+    <input type="email" id="email" name="email" required /><br /><br />
+
+    <label for="message">Message:</label><br />
+    <textarea id="message" name="message" rows="4" cols="40" required></textarea><br /><br />
+
+    <input type="submit" value="Submit" />
+  </form>
+
+  <hr />
+
+  <p style="text-align:center;">© 2025 Mahesh.</p>
+
+</body>
+</html>
